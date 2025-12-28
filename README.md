@@ -9,4 +9,4 @@ For a visual introduction, please watch the [announcement video](https://www.you
 
 You can either grab the file from here on GitHub, or alternatively on [Gumroad](https://gumroad.com/l/easybpy).
 
-For more information on the thought process behind EasyBPY, please [read this blog post](https://curtisholt.online/blog/easybpy).
+For more information on the thought process behind EasyBPY, please [read this blog post](https://curtisholt.online/easybpy).
